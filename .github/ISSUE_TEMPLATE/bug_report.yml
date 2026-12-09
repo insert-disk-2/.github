@@ -1,0 +1,49 @@
+name: "Bug report"
+description: "Something is broken, crashes or doesn't work as it should."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please search the open and closed issues first; it may already be known.
+
+        Found a security problem? Please don't report it here. Follow the [security policy](https://github.com/insert-disk-2/.github/blob/main/.github/SECURITY.md) instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened?"
+      description: "Describe the problem. Copy any error message word for word."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect to happen?"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "How can someone else make it happen? If it happened only once, describe what you did just before it."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version or build"
+      description: "If you're not sure, say where you got it and when."
+      placeholder: "e.g. 1.2.0, build 345 or commit a1b2c3d"
+  - type: input
+    id: platform
+    attributes:
+      label: "Platform"
+      description: "The operating system and its version, and the hardware if it might matter."
+      placeholder: "e.g. Windows 11 24H2"
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "Screenshots, logs and files"
+      description: "Drag files into this box to attach them: screenshots, short videos, logs or save files all help. If GitHub refuses a file, put it in a .zip archive first. Please remove personal information before you upload anything."

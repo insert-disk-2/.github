@@ -1,0 +1,25 @@
+name: "Idea or feedback"
+description: "Suggest a feature or an improvement, or share your feedback."
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your thoughts! Insert Disk 2 has too many game ideas and never enough free cycles, so not every suggestion can be built, but every one is welcome.
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea or feedback"
+      description: "What would you like to see, change or improve? Praise and criticism are welcome, too."
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: "Why does it matter to you?"
+      description: "Describe the situation or the problem behind it. That often helps more than a finished solution."
+  - type: textarea
+    id: extras
+    attributes:
+      label: "Anything else?"
+      description: "Examples from other games or tools, sketches or screenshots. Drag files into this box to attach them."

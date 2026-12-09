@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32">
+  <title>Insert Disk 2 icon</title>
+  <path fill="#2a6dd0" d="M2 0L23.172 0A2 2 0 0 1 24.586 0.586L31.414 7.414A2 2 0 0 1 32 8.828L32 30A2 2 0 0 1 30 32L2 32A2 2 0 0 1 0 30L0 2A2 2 0 0 1 2 0Z"/>
+  <path fill="#d3dae3" d="M6 2H22V10H6Z"/>
+  <path fill="#ffffff" d="M3 12L29 12A1 1 0 0 1 30 13L30 29A1 1 0 0 1 29 30L3 30A1 1 0 0 1 2 29L2 13A1 1 0 0 1 3 12Z"/>
+  <path fill="#0b1020" d="M14 3H18V9H14ZM12 14H20V16H22V20H20V22H18V24H16V26H22V28H10V26H12V24H14V22H16V20H18V16H14V18H10V16H12Z"/>
+</svg>

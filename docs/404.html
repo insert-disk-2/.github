@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disk not found · Insert Disk 2 Games</title>
+<meta name="description" content="This page is not on this disk.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%232a6dd0%22%20d%3D%22M2%200L23.172%200A2%202%200%200%201%2024.586%200.586L31.414%207.414A2%202%200%200%201%2032%208.828L32%2030A2%202%200%200%201%2030%2032L2%2032A2%202%200%200%201%200%2030L0%202A2%202%200%200%201%202%200Z%22%2F%3E%3Cpath%20fill%3D%22%23d3dae3%22%20d%3D%22M6%202H22V10H6Z%22%2F%3E%3Cpath%20fill%3D%22%23ffffff%22%20d%3D%22M2%2012H30V30H2Z%22%2F%3E%3Cpath%20fill%3D%22%230b1020%22%20d%3D%22M14%204H18V8H14ZM12%2014H20V16H22V20H20V22H18V24H16V26H22V28H10V26H12V24H14V22H16V20H18V16H14V18H10V16H12Z%22%2F%3E%3C%2Fsvg%3E" type="image/svg+xml">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --screen: #14223f;
+  --screen-text: #ffffff;
+  --screen-muted: #a3adbd;
+  --accent: #e06c00;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d1117; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 12px;
+  background: var(--bg);
+  font: 400 1.0625rem/1.65 var(--sans);
+}
+
+main {
+  width: min(100%, 600px);
+  padding: clamp(36px, 8vw, 64px) clamp(20px, 8vw, 64px);
+  border-radius: 24px;
+  background: var(--screen);
+  color: var(--screen-text);
+}
+
+.disk { display: block; width: 96px; height: 96px; }
+
+.error {
+  width: fit-content;
+  margin-top: 36px;
+  font: 500 0.875rem/1.6 var(--mono);
+  letter-spacing: 0.04em;
+  color: var(--screen-muted);
+}
+
+h1 {
+  margin: 8px 0 0;
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p { margin: 16px 0 0; color: var(--screen-muted); }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 36px;
+}
+
+a {
+  color: var(--screen-text);
+  text-decoration: underline 2px var(--accent);
+  text-underline-offset: 0.22em;
+}
+
+a:hover { text-decoration-thickness: 3px; }
+
+.button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: var(--screen-text);
+  color: #0b1020;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.button:hover { background: #d3dae3; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.button:focus-visible { border-radius: 10px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .error { animation: type 0.6s steps(26) 0.2s backwards; }
+}
+
+@keyframes type {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+</style>
+</head>
+<body>
+<main>
+  <svg class="disk" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32" role="img" aria-labelledby="disk-title">
+    <title id="disk-title">Insert Disk 2 logo</title>
+    <path fill="#2a6dd0" d="M2 0L23.172 0A2 2 0 0 1 24.586 0.586L31.414 7.414A2 2 0 0 1 32 8.828L32 30A2 2 0 0 1 30 32L2 32A2 2 0 0 1 0 30L0 2A2 2 0 0 1 2 0Z"/>
+    <path fill="#d3dae3" d="M6 2H22V10H6Z"/>
+    <path fill="#ffffff" d="M3 12L29 12A1 1 0 0 1 30 13L30 29A1 1 0 0 1 29 30L3 30A1 1 0 0 1 2 29L2 13A1 1 0 0 1 3 12Z"/>
+    <path fill="#0b1020" d="M14 3H18V9H14ZM12 14H20V16H22V20H20V22H18V24H16V26H22V28H10V26H12V24H14V22H16V20H18V16H14V18H10V16H12Z"/>
+  </svg>
+  <p class="error">ERROR 404 — DISK NOT FOUND</p>
+  <h1>This page is not on this disk.</h1>
+  <p>It may have moved, or it never made it out of the backlog.</p>
+  <p class="actions">
+    <a class="button" href="https://insert-disk-2.github.io/.github/">Back to Insert Disk 2 Games</a>
+    <a href="https://github.com/insert-disk-2">The studio on GitHub</a>
+  </p>
+</main>
+</body>
+</html>

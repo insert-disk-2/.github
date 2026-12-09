@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insert Disk 2 Games · One-person indie game studio</title>
+<meta name="description" content="Insert Disk 2 Games is a one-person indie game studio. Too many game ideas, never enough free cycles.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117">
+<link rel="canonical" href="https://insert-disk-2.github.io/.github/">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Insert Disk 2 Games">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://insert-disk-2.github.io/.github/">
+<meta property="og:title" content="Insert Disk 2 Games">
+<meta property="og:description" content="A one-person indie game studio. Too many game ideas, never enough free cycles.">
+<meta property="og:image" content="https://insert-disk-2.github.io/.github/assets/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The Insert Disk 2 Games logo, a blue floppy disk labelled 2, with the tagline: Too many game ideas, never enough free cycles.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Insert Disk 2 Games">
+<meta name="twitter:description" content="A one-person indie game studio. Too many game ideas, never enough free cycles.">
+<meta name="twitter:image" content="https://insert-disk-2.github.io/.github/assets/social-card.png">
+<meta name="twitter:image:alt" content="The Insert Disk 2 Games logo, a blue floppy disk labelled 2, with the tagline: Too many game ideas, never enough free cycles.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #0b1020;
+  --muted: #4b5567;
+  --line: #e1e5ec;
+  --surface: #f5f7fa;
+  --screen: #14223f;
+  --screen-text: #ffffff;
+  --screen-muted: #a3adbd;
+  --screen-line: #2a3a5e;
+  --accent: #e06c00;
+  --gutter: 12px;
+  --inset: 20px;
+  --radius: 16px;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --text: #ffffff;
+    --muted: #a3adbd;
+    --line: #242c3a;
+    --surface: #121a26;
+  }
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: 24px; --inset: clamp(32px, 6vw, 80px); --radius: 24px; }
+}
+
+@media (min-width: 1024px) {
+  :root { --gutter: 32px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--sans);
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+
+a {
+  color: inherit;
+  text-decoration: underline 2px var(--accent);
+  text-underline-offset: 0.22em;
+}
+
+a:hover { text-decoration-thickness: 3px; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+::selection { background: var(--accent); color: #0b1020; }
+
+code { font: 0.9em var(--mono); }
+
+.wrap { width: min(100% - 2 * var(--gutter), 1120px); margin-inline: auto; }
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.2em;
+  margin-left: 0.2em;
+  background: var(--accent);
+}
+
+/* Hero: a dark boot screen in both colour schemes */
+
+.hero { padding-top: var(--gutter); }
+
+.screen {
+  container-type: inline-size;
+  padding: clamp(40px, 7vw, 88px) var(--inset);
+  border-radius: var(--radius);
+  background: var(--screen);
+  color: var(--screen-text);
+}
+
+.boot {
+  font: 500 0.75rem/1.8 var(--mono);
+  font-size: clamp(0.6875rem, 3.9cqi, 0.9375rem);
+  letter-spacing: 0.02em;
+  color: var(--screen-muted);
+}
+
+.boot p { width: fit-content; }
+
+.boot .ok { color: var(--screen-text); }
+
+.logo { margin-top: clamp(32px, 5vw, 56px); }
+
+.logo img { width: min(100%, 840px); }
+
+.hero-copy { margin-top: clamp(28px, 4vw, 48px); }
+
+.tagline {
+  max-width: 22ch;
+  font-size: clamp(1.5rem, 1rem + 2.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.tagline span { display: inline-block; }
+
+.intro {
+  max-width: 44ch;
+  margin-top: 16px;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  color: var(--screen-muted);
+  text-wrap: pretty;
+}
+
+/* Sections */
+
+.section .wrap {
+  display: grid;
+  gap: 20px 48px;
+  padding: clamp(48px, 7vw, 88px) var(--inset);
+}
+
+.section + .section .wrap { border-top: 1px solid var(--line); }
+
+@media (min-width: 880px) {
+  .section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+}
+
+.kicker {
+  margin-bottom: 8px;
+  font: 500 0.8125rem/1.4 var(--mono);
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+h2 {
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.375rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.section-body { container-type: inline-size; max-width: 40rem; }
+
+.section-body > * + * { margin-top: 1em; }
+
+.section-body > p { color: var(--muted); text-wrap: pretty; }
+
+.section-body > .lead {
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.section-body > .readout { margin-top: 32px; }
+
+.readout {
+  padding: 6px 24px;
+  border-radius: var(--radius);
+  background: var(--screen);
+  color: var(--screen-text);
+  font: 500 0.9375rem/1.5 var(--mono);
+}
+
+.readout div { display: grid; gap: 2px 16px; padding-block: 14px; }
+
+.readout div + div { border-top: 1px solid var(--screen-line); }
+
+@media (min-width: 480px) {
+  .readout div { grid-template-columns: 8ch minmax(0, 1fr); }
+}
+
+.readout dt { color: var(--screen-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.cards { display: grid; gap: 16px; padding: 0; list-style: none; }
+
+@container (min-width: 36rem) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.card {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.card-label {
+  font: 500 0.8125rem/1.4 var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card-value {
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.card-note { margin-top: 8px; font-size: 0.9375rem; color: var(--muted); text-wrap: pretty; }
+
+/* Footer */
+
+.site-footer .wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 32px var(--inset) 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.copyright { flex: 1; }
+
+.to-top { flex: none; border-radius: 6px; }
+
+.prompt { flex: none; font: 500 0.875rem/1 var(--mono); }
+
+/* Motion, only for visitors who have not asked for less of it */
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+
+  .boot p { animation: type var(--duration) steps(var(--chars)) var(--start) backwards; }
+  .boot p:nth-child(1) { --chars: 34; --start: 0.2s; --duration: 0.68s; }
+  .boot p:nth-child(2) { --chars: 27; --start: 1s; --duration: 0.54s; }
+  .boot p:nth-child(3) { --chars: 40; --start: 1.62s; --duration: 0.8s; }
+}
+
+@keyframes type {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="screen">
+      <div class="boot">
+        <p>INSERT DISK 2 GAMES — <span class="ok">SYSTEM READY</span></p>
+        <p>640K CONVENTIONAL MEMORY <span class="ok">OK</span></p>
+        <p>LOADING PASSION PROJECTS FROM BACKLOG...</p>
+      </div>
+      <h1 class="logo"><img src="assets/logo-games-dark.svg" width="840" height="128" alt="Insert Disk 2 Games" fetchpriority="high"></h1>
+      <div class="hero-copy">
+        <p class="tagline"><span>Too many game ideas,</span> <span>never enough free cycles.</span></p>
+        <p class="intro">A one-person indie game studio, finally building the passion projects that waited in the drawer for years. One game at a time.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker" aria-hidden="true">A:\STORY.TXT</p>
+        <h2 id="story-title">The story</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead">Insert Disk 2 Games is a one-person indie game studio, founded by a software developer with decades of experience.</p>
+        <p>For years, the game ideas piled up faster than the free cycles to build them, and the passion projects stayed in the drawer. Now they are getting built, after hours.</p>
+        <p>The name is a nod to the prompt that multi-disk games used to show when the adventure continued on the next floppy: insert disk 2.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="loading-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker" aria-hidden="true">A:\BACKLOG.DAT</p>
+        <h2 id="loading-title">Now loading</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead">The first games are in development.</p>
+        <p>There are no titles to announce and no dates to promise yet. They will be shown when there is something worth playing.</p>
+        <dl class="readout">
+          <div><dt>Status</dt><dd>Compiling sidequests after hours.<span class="cursor" aria-hidden="true"></span></dd></div>
+          <div><dt>Source</dt><dd>Passion projects from the backlog</dd></div>
+          <div><dt>Mode</dt><dd>One game at a time</dd></div>
+          <div><dt>Titles</dt><dd>Not announced yet</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="find-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker" aria-hidden="true">A:\LINKS.TXT</p>
+        <h2 id="find-title">Find the studio</h2>
+      </div>
+      <div class="section-body">
+        <ul class="cards" role="list">
+          <li class="card">
+            <h3 class="card-label">Steam</h3>
+            <p class="card-value">Insert Disk 2 Games</p>
+            <p class="card-note">The developer and publisher name on Steam.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-label">GitHub</h3>
+            <p class="card-value"><a href="https://github.com/insert-disk-2">github.com/insert-disk-2</a></p>
+            <p class="card-note">The studio's home on GitHub. In code it goes by <code>InsertDisk2</code>, prefix <code>ID2</code>.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="to-top" href="#top"><img src="assets/favicon.svg" width="32" height="32" alt="Back to top"></a>
+    <p class="copyright">© Insert Disk 2 Games. All rights reserved.</p>
+    <p class="prompt" aria-hidden="true">A:\&gt;<span class="cursor"></span></p>
+  </div>
+</footer>
+</body>
+</html>
